@@ -27,4 +27,10 @@ You can open `data.csv` directly on GitHub or download it for use in a spreadshe
 - How to add a CSV file
 - How to commit changes
 - How to write a README
- ## Results
+## Results
+- Total people: 5
+- Average Score: 82.6
+- Highest Score: 95 (Sarah)
+- Lowest Score: 68 (Alex)
+- Average Age: 21
+- Top Student: Sarah from Entebbe
