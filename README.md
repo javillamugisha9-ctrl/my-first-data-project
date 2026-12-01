@@ -28,6 +28,7 @@ You can open `data.csv` directly on GitHub or download it for use in a spreadshe
 - How to commit changes
 - How to write a README
  ## Results
+- Total people: 5
 - Average Score: 86.0
 - Highest Score: 95 (Grace)
-- Total people: 5
+- Top Student: Grace from Kampala
